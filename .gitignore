@@ -1,0 +1,33 @@
+# Lean 4 build caches & temporary exports
+lean/.lake/
+lean/build/
+lean/tmp_*.export
+lean/_tamper_probe_*.lean
+*.olean
+*.ilean
+*.trace
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# LaTeX build intermediates (keep paper/main.tex, paper/refs.bib, paper/figures/*.png, dist/*.pdf, dist/*.tar.gz)
+paper/build/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~

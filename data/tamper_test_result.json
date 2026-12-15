@@ -1,0 +1,50 @@
+{
+  "timestamp_utc": "2026-12-15T07:06:35Z",
+  "permitted_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "probes_total": 4,
+  "probes_rejected": 4,
+  "all_4_rejected": true,
+  "probes": [
+    {
+      "probe": "1_sorry_injection",
+      "rc": 0,
+      "sec": 0.97,
+      "output": "L:\\Erdos 142\\04_Research_Campaigns\\15_Dec14_Erdos142_Grand_Attack_Reductions_And_Barriers\\lean\\tmpgqh8aqtw.lean:2:8: warning: declaration uses `sorry`\n'fake_A01' depends on axioms: [sorryAx]",
+      "detected_unpermitted": [
+        "sorryAx"
+      ],
+      "rejected_by_gate": true
+    },
+    {
+      "probe": "2_custom_axiom_injection",
+      "rc": 0,
+      "sec": 0.92,
+      "output": "'fake_A01' depends on axioms: [evil_oracle]",
+      "detected_unpermitted": [
+        "evil_oracle"
+      ],
+      "rejected_by_gate": true
+    },
+    {
+      "probe": "3_native_decide_injection",
+      "rc": 0,
+      "sec": 0.84,
+      "output": "'fake_nd' depends on axioms: [fake_nd._native.native_decide.ax_1_1]",
+      "detected_unpermitted": [
+        "fake_nd._native.native_decide.ax_1_1"
+      ],
+      "rejected_by_gate": true
+    },
+    {
+      "probe": "4_statement_drift_rejection",
+      "rc": 1,
+      "sec": 0.81,
+      "output": "L:\\Erdos 142\\04_Research_Campaigns\\15_Dec14_Erdos142_Grand_Attack_Reductions_And_Barriers\\lean\\tmpszg8yb_7.lean:2:90: error: Type mismatch\n  Solution.A01.left\nhas type\n  \u2200 (q T : Nat), T ^ (q + 1) \u2264 (q + 1) * Attack12.Part1.sumPow q T\nbut is expected to have type\n  \u2200 (q T : Nat), T ^ (q + 1) < (q + 1) * Attack12.Part1.sumPow q T",
+      "detected_unpermitted": [],
+      "rejected_by_gate": true
+    }
+  ]
+}

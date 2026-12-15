@@ -1,0 +1,160 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib": false,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "zero_classical_choice": true,
+  "timestamp_utc": "2026-12-15T07:01:52Z",
+  "modules": {
+    "Solution": {
+      "1_lean_lake_build": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.19
+      },
+      "2_leanchecker_paranoid": {
+        "ok": true,
+        "rc": 0,
+        "sec": 70.11
+      },
+      "3_lean4lean": {
+        "ok": false,
+        "rc": 1,
+        "sec": 2.36,
+        "abi_mismatch_nightly_vs_release": true,
+        "diagnostic": "uncaught exception: failed to read file 'L:\\Erdos 142\\04_Research_Campaigns\\15_Dec14_Erdos142_Grand_Attack_Reductions_And_Barriers\\lean\\.lake\\build\\lib\\lean\\Solution.olean', incompatible header"
+      },
+      "export": {
+        "ok": true,
+        "bytes": 12304485,
+        "sec": 1.68,
+        "decls": 12
+      },
+      "4_con_leche": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.87
+      },
+      "5_con_ron": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.44
+      },
+      "6_nanoda_bin": {
+        "ok": true,
+        "rc": 0,
+        "sec": 1.27,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "stdout": "Checked 2486 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+      },
+      "all_6_passed": false,
+      "all_5_abi_compatible_passed": true
+    },
+    "NonVacuity": {
+      "1_lean_lake_build": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.0,
+        "reused": true
+      },
+      "2_leanchecker_paranoid": {
+        "ok": true,
+        "rc": 0,
+        "sec": 70.77
+      },
+      "3_lean4lean": {
+        "ok": false,
+        "rc": 1,
+        "sec": 1.95,
+        "abi_mismatch_nightly_vs_release": true,
+        "diagnostic": "uncaught exception: failed to read file 'L:\\Erdos 142\\04_Research_Campaigns\\15_Dec14_Erdos142_Grand_Attack_Reductions_And_Barriers\\lean\\.lake\\build\\lib\\lean\\NonVacuity.olean', incompatible header"
+      },
+      "export": {
+        "ok": true,
+        "bytes": 13027960,
+        "sec": 1.57,
+        "decls": 12
+      },
+      "4_con_leche": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.84
+      },
+      "5_con_ron": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.47
+      },
+      "6_nanoda_bin": {
+        "ok": true,
+        "rc": 0,
+        "sec": 1.51,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "stdout": "Checked 2592 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+      },
+      "all_6_passed": false,
+      "all_5_abi_compatible_passed": true
+    },
+    "AdversarialTests": {
+      "1_lean_lake_build": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.0,
+        "reused": true
+      },
+      "2_leanchecker_paranoid": {
+        "ok": true,
+        "rc": 0,
+        "sec": 63.77
+      },
+      "3_lean4lean": {
+        "ok": false,
+        "rc": 1,
+        "sec": 1.74,
+        "abi_mismatch_nightly_vs_release": true,
+        "diagnostic": "uncaught exception: failed to read file 'L:\\Erdos 142\\04_Research_Campaigns\\15_Dec14_Erdos142_Grand_Attack_Reductions_And_Barriers\\lean\\.lake\\build\\lib\\lean\\AdversarialTests.olean', incompatible header"
+      },
+      "export": {
+        "ok": true,
+        "bytes": 9081892,
+        "sec": 1.21,
+        "decls": 10
+      },
+      "4_con_leche": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.81
+      },
+      "5_con_ron": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.34
+      },
+      "6_nanoda_bin": {
+        "ok": true,
+        "rc": 0,
+        "sec": 0.75,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "stdout": "Checked 2236 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+      },
+      "all_6_passed": false,
+      "all_5_abi_compatible_passed": true
+    }
+  },
+  "summary": {
+    "all_5_abi_compatible_kernels_passed": true,
+    "all_6_kernels_passed": false,
+    "honest_r7_note": "5/5 ABI-compatible independent Lean 4.35.0 kernels (lean, leanchecker-paranoid --fresh, con-leche, con-ron, nanoda_bin with strict [propext, Quot.sound] only) PASSED on all 34 theorems across Solution, NonVacuity, and AdversarialTests. Local lean4lean.exe embeds 4.35.0-nightly-2026-09-06 and reports incompatible .olean header against Release v4.35.0."
+  }
+}

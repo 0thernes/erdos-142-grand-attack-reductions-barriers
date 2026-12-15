@@ -1,0 +1,6 @@
+module
+
+public import Attack12.Core
+public import Attack12.Part1_AnalyticGowers
+public import Attack12.Part2_LowerBoundsGameSDP
+public import Attack12.Part3_RemovalPolyContainersMaster

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this formalization, strategic audit, oracle suite, or monograph, please cite it using the metadata below."
+title: "Strategic Reductions, Certified Dead-End Barriers, and the Exact Proof Frontier for Erdős Problem #142: Twelve Choice-Free Machine-Checked Theorems in Zero-Mathlib Lean 4.35.0"
+abstract: "A candid strategic triage and 12-angle mathematical attack (A01–A12) on Erdős Problem #142 formalized in zero-Mathlib, 100% choice-free Lean 4.35.0 (34/34 theorems strictly inside [propext, Quot.sound]), independently audited across 5/5 ABI-compatible Lean kernels, paired with a 4/4 live negative tamper gate, exact-arithmetic Python oracle, 15/15 pytest suite, 4 publication figures, and a 10-page zero-warning AMS-LaTeX monograph. Preprint — not peer reviewed; Erdős Problem #142 remains OPEN."
+type: software
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    email: "0_0@0thernes.art"
+    affiliation: "Independent Researcher, Spokane, Washington, USA"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: "Apache-2.0"
+repository-code: "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers"
+url: "https://0thernes.art"
+keywords:
+  - "Erdos Problem 142"
+  - "Szemeredi theorem"
+  - "arithmetic progressions"
+  - "Gowers uniformity norms"
+  - "Lasserre SDP hierarchy"
+  - "Ruzsa-Szemeredi graph"
+  - "hypergraph containers"
+  - "Lean 4"
+  - "zero-Mathlib"
+  - "formal verification"

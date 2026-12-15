@@ -1,0 +1,75 @@
+# SPDX-License-Identifier: Apache-2.0
+# Informational CI & SLSA Provenance workflow (Build Standard v1.2.0 R1-R3: non-blocking, direct-to-main).
+name: Verify 12 Strategic Angles & Provenance
+
+on:
+  push:
+    branches: ["main"]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+
+jobs:
+  lean-and-python-verify:
+    name: Lean 4.35.0 (0-Choice) & Exact Oracle
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan and Lean 4.35.0
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build zero-Mathlib Lean 4.35.0 suite (--wfail)
+        working-directory: lean
+        run: lake build --wfail
+
+      - name: Audit verbatim choice-free axioms (VerifyAxioms.lean)
+        working-directory: lean
+        run: lake env lean VerifyAxioms.lean
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pytest
+        run: pip install pytest
+
+      - name: Run live negative tamper test (4/4)
+        run: python scripts/test_tamper.py
+
+      - name: Run independent exact-arithmetic 12-angle oracle
+        run: python scripts/attempt_all_12_angles.py
+
+      - name: Run full pytest suite (15/15)
+        run: python -m pytest tests/test_12_angles.py -v
+
+  release-provenance:
+    name: Release Checksums & SLSA Build Provenance
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [lean-and-python-verify]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify release PDF and arXiv tarball digests
+        run: |
+          sha256sum dist/Donahue_2026_Erdos142_Grand_Attack_Reductions_Barriers.pdf dist/arxiv_submission.tar.gz CHECKSUMS.sha256 > SHA256SUMS
+          cat SHA256SUMS
+
+      - name: Attest SLSA build provenance (Sigstore Rekor)
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: |
+            dist/Donahue_2026_Erdos142_Grand_Attack_Reductions_Barriers.pdf
+            dist/arxiv_submission.tar.gz
+            CHECKSUMS.sha256
+            SHA256SUMS

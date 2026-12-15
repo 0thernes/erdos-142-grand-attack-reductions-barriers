@@ -1,0 +1,118 @@
+# yaml-language-server: $schema=./repo-standard.schema.json
+standard: "1.2.0"
+name: "erdos-142-grand-attack-reductions-barriers"
+description: "Twelve choice-free zero-Mathlib Lean 4.35.0 strategic reductions and certified dead-end barriers, exact-arithmetic oracles, and AMS-LaTeX preprint monograph for Erdos Problem #142 (problem remains OPEN)."
+owner: "Alexander Stephen Donahue"
+year: 2026
+project_type: research
+stack:
+  - python
+  - other
+flags:
+  public: true
+  package: false
+  visual: true
+  ui: false
+  native: false
+  ai: false
+  personal_data: false
+  service: false
+  deployed: false
+  api: false
+  perf: false
+  concurrent: false
+  numeric: true
+  experimental: true
+  ml: false
+  formal: true
+items:
+  A01: {status: done, evidence: "README.md"}
+  A02: {status: done, evidence: "README.md status header"}
+  A03: {status: done, evidence: "REPLICATION.md"}
+  A04: {status: done, evidence: "README.md and REPLICATION.md"}
+  A05: {status: done, evidence: "paper/figures/*.png (4 visually inspected 300-DPI figures)"}
+  A06: {status: done, evidence: "LICENSE (Apache-2.0) and LICENSE-DOCS (CC-BY-4.0)"}
+  A07: {status: done, evidence: "CHANGELOG.md"}
+  A08: {status: done, evidence: "VERSION (1.0.0)"}
+  A09: {status: done, evidence: "tests/test_12_angles.py (15/15 PASS)"}
+  A10: {status: done, evidence: ".github/workflows/ci.yml (informational only)"}
+  A11: {status: done, evidence: "dist/Donahue_2026_Erdos142_Grand_Attack_Reductions_Barriers.pdf and dist/arxiv_submission.tar.gz"}
+  A12: {status: done, evidence: ".gitignore"}
+  A13: {status: done, evidence: ".gitattributes and .editorconfig"}
+  A14: {status: done, evidence: "CONTRIBUTING.md"}
+  A15: {status: done, evidence: "CODE_OF_CONDUCT.md"}
+  A16: {status: done, evidence: "SECURITY.md"}
+  A17: {status: done, evidence: "SUPPORT.md"}
+  A18: {status: n/a, note: "R4 excludes PR templates and boilerplate issue trackers on lean research campaigns"}
+  A19: {status: done, evidence: "CITATION.cff and repo.yaml metadata"}
+  A20: {status: done, evidence: "paper/ and governance docs"}
+  A21: {status: done, evidence: "STATEMENT_FIDELITY.md"}
+  A22: {status: done, evidence: "CITATION.cff"}
+  A23: {status: done, evidence: "Canonical author Alexander Stephen Donahue (ORCID 0009-0006-8168-9648)"}
+  A24: {status: done, evidence: ".gitignore excludes build caches; no secrets"}
+  A25: {status: n/a, note: "Local Windows verification plus Linux informational CI in .github/workflows/ci.yml"}
+  A26: {status: n/a, note: "Publication figures in paper/figures/ serve as visual previews"}
+  A27: {status: n/a, note: "Static PDF monograph and arXiv source bundle distributed directly"}
+  A28: {status: done, evidence: "lean/lakefile.toml and formalization.yaml"}
+  A29: {status: done, evidence: "ROADMAP.md"}
+  A30: {status: done, evidence: "Complete R7 10-class audit in LIMITATIONS.md and paper/main.tex Table 2"}
+  A31: {status: done, evidence: "justfile"}
+  A32: {status: done, evidence: "AGENTS.md, CLAUDE.md, GEMINI.md"}
+  A33: {status: done, evidence: "lean/lean-toolchain and REPLICATION.md"}
+  A34: {status: n/a, note: "Not a deployed service (flags.service=false)"}
+  A35: {status: n/a, note: "Research archive registration tracked in ROADMAP.md; no live database"}
+  A36: {status: n/a, note: "Not a deployed service (flags.deployed=false)"}
+  A37: {status: n/a, note: "No speed/latency claims (flags.perf=false)"}
+  A38: {status: n/a, note: "No interactive UI (flags.ui=false)"}
+  A39: {status: done, evidence: "THIRD_PARTY_NOTICES.md"}
+  A40: {status: n/a, note: "Ships no runtime AI model (flags.ai=false); AI authoring disclosure in paper/main.tex and LIMITATIONS.md"}
+  A41: {status: n/a, note: "Initial v1.0.0 release"}
+  A42: {status: done, evidence: "README.md and ROADMAP.md"}
+  A43: {status: done, evidence: "lean/NonVacuity.lean (12 constructive witnesses)"}
+  A44: {status: done, evidence: "CLAIMS.md and STATEMENT_FIDELITY.md"}
+  A45: {status: n/a, note: "Processes zero personal data (flags.personal_data=false)"}
+  B01: {status: done, evidence: "REPLICATION.md and clean-room arXiv tarball verification"}
+  B02: {status: done, evidence: "lean/lean-toolchain (v4.35.0) and zero external Lean dependencies"}
+  B03: {status: done, evidence: "Exact integer/rational deterministic oracles and choice-free Lean proofs"}
+  B04: {status: done, evidence: "CLAIMS.md"}
+  B05: {status: done, evidence: "tests/test_12_angles.py"}
+  B06: {status: done, evidence: "lean/AdversarialTests.lean (10 formal sharpness proofs) and scripts/test_tamper.py (4/4)"}
+  B07: {status: done, evidence: "Regression tests for A01-A11 and zero-Classical.choice axiom audit"}
+  B08: {status: done, evidence: "data/attack12_oracle_results.json and data/verify_axioms_output.txt"}
+  B09: {status: n/a, note: "No network API (flags.api=false)"}
+  B10: {status: done, evidence: "Randomized differential property tests in tests/test_12_angles.py"}
+  B11: {status: done, evidence: "Differential verification between Lean proofs and independent Python exact oracle"}
+  B12: {status: done, evidence: "scripts/attempt_all_12_angles.py independent exact-arithmetic oracle"}
+  B13: {status: done, evidence: "scripts/test_tamper.py live proof-tamper mutation tests (4/4)"}
+  B14: {status: n/a, note: "Exact algebraic identities verified directly across parameter families"}
+  B15: {status: n/a, note: "Deterministic exhaustive + randomized property testing used instead of coverage fuzzer"}
+  B16: {status: n/a, note: "No native C/C++ project source (flags.native=false); Lean kernel checks all proofs"}
+  B17: {status: done, evidence: "Static Lean hygiene checks in tests/test_12_angles.py"}
+  B18: {status: done, evidence: "Lean 4.35.0 dependent type checker with autoImplicit=false"}
+  B19: {status: n/a, note: "No concurrent runtime code (flags.concurrent=false)"}
+  B20: {status: done, evidence: "100% exact Python int/Fraction arithmetic avoiding floating-point drift"}
+  B21: {status: done, evidence: "scripts/test_tamper.py failure injection (sorry, rogue axiom, native_decide, statement drift)"}
+  B22: {status: done, evidence: "lean/Challenge.lean and lean/Solution.lean (12 strategic angles, 34 theorems)"}
+  B23: {status: n/a, note: "Full deductive proof in Lean 4 supersedes finite model checking"}
+  B24: {status: done, evidence: "Zero-Mathlib, zero-Classical.choice Lean 4.35.0 audited across 5/5 ABI-compatible kernels"}
+  B25: {status: n/a, note: "No imperative C/Rust system code; deductive verification used"}
+  B26: {status: done, evidence: "Exact benchmarks in scripts/attempt_all_12_angles.py"}
+  B27: {status: n/a, note: "No speed claims (flags.perf=false)"}
+  B28: {status: done, evidence: "Deterministic fixed seeds in randomized differential tests"}
+  B29: {status: n/a, note: "Exact deterministic combinatorics and deductive proofs; no stochastic p-values"}
+  B30: {status: n/a, note: "Exact integer/rational ratios rather than sample confidence intervals"}
+  B31: {status: n/a, note: "No statistical hypothesis battery"}
+  B32: {status: n/a, note: "Pure mathematical proof and exact-arithmetic verification"}
+  B33: {status: n/a, note: "No ML models trained (flags.ml=false)"}
+  B34: {status: done, evidence: "Independent 5-kernel Lean audit + exact Python oracle + verified DOI/arXiv bibliography"}
+  B35: {status: n/a, note: "Zero external Lean packages; minimal local scripts"}
+  B36: {status: done, evidence: "SECURITY.md proof-soundness and statement-fidelity threat model"}
+  B37: {status: done, evidence: "CHECKSUMS.sha256, CHECKSUMS.sha256.tsr (DigiCert RFC 3161), CHECKSUMS.sha256.ots (3-calendar Bitcoin OTS)"}
+  B38: {status: done, evidence: "data/six_kernel_audit.json, data/verify_axioms_output.txt, data/tamper_test_result.json"}
+  B39: {status: done, evidence: "CHECKSUMS.sha256 covers all JSON receipts, source files, figures, PDF, and arXiv tarball"}
+  B40: {status: done, evidence: "data/six_kernel_audit.json and data/verify_axioms_output.txt"}
+  B41: {status: done, evidence: "LIMITATIONS.md"}
+  B42: {status: done, evidence: "CLAIMS.md Falsifiability Matrix"}
+  B43: {status: done, evidence: "REPLICATION.md"}
+  B44: {status: done, evidence: "Five independent Lean 4.35.0 kernels (C++ and Rust) plus independent Python oracle"}
+  B45: {status: done, evidence: "10 formal adversarial tests in lean/AdversarialTests.lean; external peer review pending"}

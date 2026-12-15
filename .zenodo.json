@@ -1,0 +1,30 @@
+{
+  "title": "Strategic Reductions, Certified Dead-End Barriers, and the Exact Proof Frontier for Erdős Problem #142: Twelve Choice-Free Machine-Checked Theorems in Zero-Mathlib Lean 4.35.0",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-15",
+  "description": "Preprint (not peer reviewed). Erdős Problem #142 remains OPEN. Zero-Mathlib, 100% choice-free Lean 4.35.0 formalization of 12 strategic attack angles (A01–A12; 34/34 theorems strictly inside [propext, Quot.sound] with zero Classical.choice, zero sorry, zero custom axioms, zero native_decide; 12 non-vacuity witnesses; 10 formal adversarial proofs; audited across 5/5 ABI-compatible C++ and Rust Lean 4.35.0 kernels including hard-error nanoda_bin; 4/4 live negative tamper gate), independent exact-arithmetic Python oracle, 15/15 pytest suite, 4 visually verified 300-DPI figures, and 10-page zero-warning AMS-LaTeX monograph.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Erdos Problem 142",
+    "Szemeredi theorem",
+    "arithmetic progressions",
+    "Gowers norms",
+    "Lasserre hierarchy",
+    "Ruzsa-Szemeredi graph",
+    "hypergraph containers",
+    "Behrend construction",
+    "Lean 4",
+    "formal verification",
+    "zero-Mathlib"
+  ],
+  "notes": "Preprint (Not Peer Reviewed). Erdős Problem #142 remains OPEN; no asymptotic resolution of r_k(N) is claimed. AI-assisted proof engineering and typesetting under human direction by Alexander Stephen Donahue is transparently disclosed in paper/main.tex and LIMITATIONS.md. Local lean4lean.exe nightly-vs-release .olean ABI mismatch is honestly documented in LIMITATIONS.md; all modules pass 5/5 ABI-compatible independent kernels (lean, leanchecker-paranoid, con-leche, con-ron, nanoda_bin)."
+}

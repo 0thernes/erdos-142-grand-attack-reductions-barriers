@@ -1,0 +1,34 @@
+'Solution.A01' depends on axioms: [propext, Quot.sound]
+'Solution.A02' depends on axioms: [propext, Quot.sound]
+'Solution.A03' depends on axioms: [propext, Quot.sound]
+'Solution.A04' depends on axioms: [propext, Quot.sound]
+'Solution.A05' depends on axioms: [propext, Quot.sound]
+'Solution.A06' depends on axioms: [propext, Quot.sound]
+'Solution.A07' depends on axioms: [propext, Quot.sound]
+'Solution.A08' depends on axioms: [propext, Quot.sound]
+'Solution.A09' depends on axioms: [propext, Quot.sound]
+'Solution.A10' depends on axioms: [propext, Quot.sound]
+'Solution.A11' depends on axioms: [propext, Quot.sound]
+'Solution.A12' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv01_a01_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv02_a02_bent_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv03_a03_gvn4_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv04_a04_abel_harmonic_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv05_a05_sphere_hyperplane_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv06_a06_cyclic_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv07_a07_lasserre2_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv08_a08_stanley4_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv09_a09_rs_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv10_a10_carry_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv11_a11_container_witness' depends on axioms: [propext, Quot.sound]
+'NonVacuity.nv12_master_witness' depends on axioms: [propext, Quot.sound]
+'AdversarialTests.at01_a01_constant_boost_exceeds_quadratic' does not depend on any axioms
+'AdversarialTests.at02_a02_bent_strict_separation' depends on axioms: [propext, Quot.sound]
+'AdversarialTests.at03_a03_coprimality_necessary' does not depend on any axioms
+'AdversarialTests.at04_a04_harmonic_beats_constant_3' depends on axioms: [propext, Quot.sound]
+'AdversarialTests.at05_a06_strict_lp1_integrality_gap' depends on axioms: [propext, Quot.sound]
+'AdversarialTests.at06_a07_k2_collapses_barrier_to_zero' does not depend on any axioms
+'AdversarialTests.at07_a08_non_3ap_free_breaks_diag_rep' does not depend on any axioms
+'AdversarialTests.at08_a08_strict_domination_gap' depends on axioms: [propext, Quot.sound]
+'AdversarialTests.at09_a09_even_modulus_breaks_halfMod' does not depend on any axioms
+'AdversarialTests.at10_a10_base1_breaks_carry_destruction' does not depend on any axioms
