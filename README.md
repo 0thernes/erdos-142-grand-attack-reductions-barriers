@@ -100,5 +100,7 @@ See [`REPLICATION.md`](REPLICATION.md), [`CLAIMS.md`](CLAIMS.md), [`STATEMENT_FI
 
 ## Archival & Palomar Registry Provenance (`v1.1.0`)
 
+- **Zenodo Archival DOI (`v1.1.0`):** [`10.5281/zenodo.25266875`](https://doi.org/10.5281/zenodo.25266875)
+
 - **Software Heritage Snapshot SWHID (`v1.0.0`):** `swh:1:snp:a27bdff700f426366bd05ace6e66c801288ead4d` ([browse archive](https://archive.softwareheritage.org/swh:1:snp:a27bdff700f426366bd05ace6e66c801288ead4d/))
 - **Palomar Registry Readiness:** All `.lean` files use Lean 4.35 `module` headers; standalone zero-import `lean/PalomarChallenge.lean` paired with choice-free `lean/PalomarSolution.lean` passes `lake comparator --config lean/comparator.json` strictly within `["propext", "Quot.sound"]`, and `formalization.yaml` validates against Palomar `v0.4` schema.

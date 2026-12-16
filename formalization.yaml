@@ -46,10 +46,10 @@ sources:
     id: "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers"
     type: "original-proof"
     location: "Theorems A01–A12 (Palomar flagship subset: A01, A03, A05, A07, A10)"
-    relationship: "formalizes"
+    relationship: "other"
     author_endorsement: "participated"
     note: >-
-      Original preprint (not peer reviewed) by Alexander Stephen Donahue. Software Heritage
+      Original preprint (not peer reviewed) by Alexander Stephen Donahue. Zenodo DOI: https://doi.org/10.5281/zenodo.25266875 . Software Heritage
       archive snapshot: swh:1:snp:a27bdff700f426366bd05ace6e66c801288ead4d.
   - title: "Erdős Problem #142"
     authors:
