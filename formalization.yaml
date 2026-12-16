@@ -1,62 +1,131 @@
-schema_version: "1.0"
-project: "erdos-142-grand-attack-reductions-barriers"
-version: "1.0.0"
-author: "Alexander Stephen Donahue"
-orcid: "0009-0006-8168-9648"
-affiliation: "Independent Researcher, Spokane, Washington, USA"
-toolchain: "leanprover/lean4:v4.35.0"
-dependencies: []
-mathlib: false
-compiler_options:
-  autoImplicit: false
-  relaxedAutoImplicit: false
-challenge_file:
-  path: "lean/Challenge.lean"
-  lines: 138
-  bytes: 6888
-  palomar_compliant: true
-modules:
-  - "Attack12.Core"
-  - "Attack12.Part1_AnalyticGowers"
-  - "Attack12.Part2_LowerBoundsGameSDP"
-  - "Attack12.Part3_RemovalPolyContainersMaster"
-  - "Attack12"
-  - "Challenge"
-  - "Solution"
-  - "NonVacuity"
-  - "AdversarialTests"
-  - "VerifyAxioms"
-audited_modules:
-  - "Solution"
-  - "NonVacuity"
-  - "AdversarialTests"
-axioms:
-  permitted:
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+# SPDX-License-Identifier: Apache-2.0
+version: "v0.4"
+release_version: "1.1.0"
+
+project:
+  name: "Strategic Attack on Erdős Problem #142: Twelve Formalized Reductions, Higher-Order Barriers, and the Exact 2026 Open Frontier (A01–A12)"
+  description: >-
+    Standalone zero-Mathlib, 100% choice-free Lean 4.35.0 formalization of twelve exact
+    quantitative reductions, lower-bound compressions, and structural dead-end barriers
+    surrounding Erdős Problem #142 (A01–A12), paired with 12 constructive non-vacuity
+    witnesses and 10 adversarial counterexamples (34 audited declarations strictly within
+    [propext, Quot.sound], zero Classical.choice, zero sorry, zero native_decide).
+    The isolated zero-import PalomarChallenge.lean surface specifies five flagship theorems
+    (Faulhaber 1/(q+1) sifting wall vs. geometric escape, constant-1 4-AP Generalized von
+    Neumann on Z/NZ, double-invariant sphere-intersect-hyperplane Behrend compression,
+    all-k level-2 Lasserre (k-2)/(k-1) barrier, and base-p carry destruction / Freiman
+    (2/3)^n loss) discharged by PalomarSolution.lean. Erdős Problem #142 remains OPEN for all k >= 3.
+  authors:
+    - name: "Alexander Stephen Donahue"
+      github: "0thernes"
+      orcid: "0009-0006-8168-9648"
+      affiliation: "Independent Researcher, Spokane, Washington, USA"
+  responsible_maintainers:
+    - name: "Alexander Stephen Donahue"
+      github: "0thernes"
+      orcid: "0009-0006-8168-9648"
+      email: "0_0@0thernes.art"
+  license: "Apache-2.0"
+
+classification:
+  arxiv:
+    - "math.NT"
+    - "math.CO"
+    - "cs.LO"
+  msc2020:
+    - "11B25"
+    - "11B30"
+    - "05D10"
+    - "68V20"
+
+sources:
+  - title: "Strategic Attack on Erdős Problem #142: Twelve Formalized Reductions, Higher-Order Barriers, and the Exact 2026 Open Frontier"
+    authors:
+      - "Alexander Stephen Donahue"
+    id: "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers"
+    type: "original-proof"
+    location: "Theorems A01–A12 (Palomar flagship subset: A01, A03, A05, A07, A10)"
+    relationship: "formalizes"
+    author_endorsement: "participated"
+    note: >-
+      Original preprint (not peer reviewed) by Alexander Stephen Donahue. Software Heritage
+      archive snapshot: swh:1:snp:a27bdff700f426366bd05ace6e66c801288ead4d.
+  - title: "Erdős Problem #142"
+    authors:
+      - "Paul Erdős"
+      - "Pál Turán"
+    id: "https://www.erdosproblems.com/142"
+    type: "web post"
+    location: "Problem #142 open conjecture context"
+    relationship: "background"
+    author_endorsement: "n/a"
+    note: "Open asymptotic problem context; Erdős Problem #142 remains OPEN for every k >= 3."
+
+status:
+  scope: >-
+    Complete zero-Mathlib, choice-free Lean 4.35.0 verification of all 5 compared flagship
+    theorems in lean/PalomarSolution.lean discharging the 5 deliberate by sorry placeholders in
+    the zero-import lean/PalomarChallenge.lean file (zero sorry in definitions; zero sorry,
+    zero Classical.choice, zero native_decide in all proof modules). All 34 declarations in
+    Solution, NonVacuity, and AdversarialTests audit strictly within [propext, Quot.sound].
+    Erdős Problem #142 remains OPEN asymptotically.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
     - "propext"
     - "Quot.sound"
-  zero_classical_choice: true
-  forbidden_present: false
-  sorry_count: 0
-  admit_count: 0
-  custom_axiom_count: 0
-  native_decide_count: 0
-  partial_def_count: 0
-  choice_free_theorems: 34
-  total_audited_theorems: 34
-  axiom_free_adversarial_theorems: 6
-kernels:
-  abi_compatible_passed:
-    - "lean"
-    - "leanchecker-paranoid"
-    - "con-leche"
-    - "con-ron"
-    - "nanoda_bin"
-  abi_mismatch_documented:
-    - name: "lean4lean"
-      classification: "issue"
-      reason: "Installed local lean4lean.exe embeds 4.35.0-nightly-2026-09-06 and rejects Lean 4.35.0 Release Init/Prelude.olean with incompatible header."
-witnesses:
-  non_vacuity_count: 12
-  adversarial_counterexample_count: 10
-  live_tamper_probes_passed: 4
-  live_tamper_probes_total: 4
+  main_results:
+    - declaration: "Attack12.Palomar.a01_faulhaber_wall_and_geometric_escape"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+    - declaration: "Attack12.Palomar.a03_exact_constant1_4ap_generalized_von_neumann"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+    - declaration: "Attack12.Palomar.a05_double_invariant_sphere_hyperplane_compression"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+    - declaration: "Attack12.Palomar.a07_all_k_level2_lasserre_barrier"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+    - declaration: "Attack12.Palomar.a10_base_p_carry_destruction_and_freiman_loss"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+
+fidelity:
+  divergences: >-
+    All five compared theorems are exact algebraic/combinatorial integer and natural-number
+    theorems formalized directly without real-analytic approximations. They formalize
+    quantitative reductions and structural barriers surrounding Erdős Problem #142 and do
+    not claim an asymptotic resolution of Erdős Problem #142.
+
+automation:
+  methods:
+    - method: "manual"
+      prompting_notes: "Alexander Stephen Donahue directed problem formulation, strategic angle selection, honest scope boundaries, and verification criteria."
+    - method: "agent"
+      models:
+        - "Gemini"
+      framework: "Antigravity"
+      tool_setup: "Standalone zero-Mathlib Lean 4.35.0 (autoImplicit=false), leanchecker-paranoid, con-leche, con-ron, nanoda_bin, lake comparator."
+      prompting_notes: "Assisted with choice-free Lean 4.35.0 formalization, Python exact oracle verification, and AMS-LaTeX typesetting under human direction."
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Alexander Stephen Donahue"
+  notes: >-
+    Preprint (not externally peer-reviewed). Independently verified across 5 ABI-compatible
+    Lean 4.35.0 kernels (lean --wfail, leanchecker-paranoid, con-leche, con-ron, nanoda_bin
+    with strict [propext, Quot.sound]), official lake comparator, a 4/4 live negative tamper
+    gate, and an independent exact-arithmetic Python test suite.

@@ -9,7 +9,7 @@ authors:
     orcid: "https://orcid.org/0009-0006-8168-9648"
     email: "0_0@0thernes.art"
     affiliation: "Independent Researcher, Spokane, Washington, USA"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-15"
 license: "Apache-2.0"
 repository-code: "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers"

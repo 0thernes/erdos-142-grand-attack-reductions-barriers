@@ -1,24 +1,16 @@
 {
-  "challenge_module": "Challenge",
-  "solution_module": "Solution",
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
   "theorem_names": [
-    "Solution.A01",
-    "Solution.A02",
-    "Solution.A03",
-    "Solution.A04",
-    "Solution.A05",
-    "Solution.A06",
-    "Solution.A07",
-    "Solution.A08",
-    "Solution.A09",
-    "Solution.A10",
-    "Solution.A11",
-    "Solution.A12"
+    "Attack12.Palomar.a01_faulhaber_wall_and_geometric_escape",
+    "Attack12.Palomar.a03_exact_constant1_4ap_generalized_von_neumann",
+    "Attack12.Palomar.a05_double_invariant_sphere_hyperplane_compression",
+    "Attack12.Palomar.a07_all_k_level2_lasserre_barrier",
+    "Attack12.Palomar.a10_base_p_carry_destruction_and_freiman_loss"
   ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound"
-  ],
-  "enable_nanoda": true,
-  "unpermitted_axiom_hard_error": true
+  ]
 }

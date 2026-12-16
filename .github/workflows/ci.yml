@@ -21,6 +21,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Install bubblewrap for Palomar comparator sandbox
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+
       - name: Install elan and Lean 4.35.0
         run: |
           curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
@@ -29,6 +34,13 @@ jobs:
       - name: Build zero-Mathlib Lean 4.35.0 suite (--wfail)
         working-directory: lean
         run: lake build --wfail
+
+      - name: Verify zero-import PalomarChallenge & sandboxed lake comparator
+        working-directory: lean
+        run: |
+          lake build PalomarChallenge
+          LEAN_PATH="" lean PalomarChallenge.lean
+          lake comparator --config comparator.json
 
       - name: Audit verbatim choice-free axioms (VerifyAxioms.lean)
         working-directory: lean

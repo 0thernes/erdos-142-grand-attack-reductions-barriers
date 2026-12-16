@@ -95,3 +95,10 @@ python -m pytest tests/test_12_angles.py -v
 ```
 
 See [`REPLICATION.md`](REPLICATION.md), [`CLAIMS.md`](CLAIMS.md), [`STATEMENT_FIDELITY.md`](STATEMENT_FIDELITY.md), and [`LIMITATIONS.md`](LIMITATIONS.md) for full details.
+
+---
+
+## Archival & Palomar Registry Provenance (`v1.1.0`)
+
+- **Software Heritage Snapshot SWHID (`v1.0.0`):** `swh:1:snp:a27bdff700f426366bd05ace6e66c801288ead4d` ([browse archive](https://archive.softwareheritage.org/swh:1:snp:a27bdff700f426366bd05ace6e66c801288ead4d/))
+- **Palomar Registry Readiness:** All `.lean` files use Lean 4.35 `module` headers; standalone zero-import `lean/PalomarChallenge.lean` paired with choice-free `lean/PalomarSolution.lean` passes `lake comparator --config lean/comparator.json` strictly within `["propext", "Quot.sound"]`, and `formalization.yaml` validates against Palomar `v0.4` schema.

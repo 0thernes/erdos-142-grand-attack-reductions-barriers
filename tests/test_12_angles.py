@@ -252,7 +252,7 @@ def test_a11_container_duality_exact():
 def test_lean_static_hygiene_and_challenge_budget():
     lean_files = sorted(LEAN_DIR.rglob("*.lean"))
     lean_files = [f for f in lean_files if ".lake" not in f.parts]
-    assert len(lean_files) == 10, f"Expected 10 Lean files, got {len(lean_files)}"
+    assert len(lean_files) == 12, f"Expected 12 Lean files, got {len(lean_files)}"
     forbidden = [
         (r"\bsorry\b", "sorry"),
         (r"\badmit\b", "admit"),
@@ -263,14 +263,18 @@ def test_lean_static_hygiene_and_challenge_budget():
     ]
     for lf in lean_files:
         txt = lf.read_text(encoding="utf-8")
+        assert txt.splitlines()[0].strip() == "module", f"Missing Palomar `module` header in {lf.name}"
         # Strip block and line comments for keyword check
         no_block = re.sub(r"/-.*?-/", "", txt, flags=re.S)
         no_comments = re.sub(r"--[^\n]*", "", no_block)
         for pat, label in forbidden:
+            if lf.name == "PalomarChallenge.lean" and label == "sorry":
+                continue
             assert not re.search(pat, no_comments, flags=re.M), f"Forbidden {label} in {lf.name}"
-    chal = LEAN_DIR / "Challenge.lean"
-    assert len(chal.read_text(encoding="utf-8").splitlines()) <= 1000
-    assert chal.stat().st_size <= 100 * 1024
+    for cname in ("Challenge.lean", "PalomarChallenge.lean"):
+        chal = LEAN_DIR / cname
+        assert len(chal.read_text(encoding="utf-8").splitlines()) <= 1000
+        assert chal.stat().st_size <= 100 * 1024
 
 
 def test_verbatim_axioms_zero_classical_choice():
