@@ -19,14 +19,13 @@ project:
   authors:
     - name: "Alexander Stephen Donahue"
       github: "0thernes"
-      orcid: "0009-0006-8168-9648"
       affiliation: "Independent Researcher, Spokane, Washington, USA"
   responsible_maintainers:
     - name: "Alexander Stephen Donahue"
       github: "0thernes"
-      orcid: "0009-0006-8168-9648"
       email: "0_0@0thernes.art"
   license: "Apache-2.0"
+  orcid: "0009-0006-8168-9648"
 
 classification:
   arxiv:
