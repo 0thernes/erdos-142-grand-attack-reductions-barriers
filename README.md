@@ -13,6 +13,8 @@
 
 ## Current files and the historical timestamp
 
+The historical verification table records runs on compatible tools. Some modes share an implementation or exported data. Do not infer five independent proof systems. Check the manifest before running the oracles and tamper tests, which overwrite saved reports. Use a disposable checkout for those runs.
+
 For this revision, check [MANIFEST.sha256](MANIFEST.sha256) on an LF checkout
 with `sha256sum -c MANIFEST.sha256`. It lists every tracked file except
 itself. The entries hash the exact file contents stored by Git. Record the
@@ -41,14 +43,14 @@ receipts do not authenticate the new inventory, authorship or the proofs.
 - **34/34 Machine-Checked Lean 4.35.0 Theorems** (`Solution.A01`–`A12`, `NonVacuity.nv01`–`nv12`, `AdversarialTests.at01`–`at10`):
   - **0 `sorry`**, **0 `admit`**, **0 custom axioms**, **0 `native_decide`**, **0 `partial def`**, **0 Mathlib dependencies**, **`autoImplicit = false`**.
   - **100% ZERO `Classical.choice`:** All 34 declarations sit strictly inside `[propext, Quot.sound]` (with 6 adversarial tests using zero axioms at all).
-- **5/5 ABI-Compatible Independent Lean 4.35.0 Kernels PASSED** ([`data/six_kernel_audit.json`](data/six_kernel_audit.json)):
+- **Five historical checker runs passed on compatible tools** ([`data/six_kernel_audit.json`](data/six_kernel_audit.json)):
 
 | Verifier / Kernel | Implementation | `Solution` (12) | `NonVacuity` (12) | `AdversarialTests` (10) | Strict Axiom Gate |
 |---|---|---:|---:|---:|---|
 | `lean` (`lake build --wfail`) | Official C++ kernel | PASS (0.19s) | PASS | PASS | `[propext, Quot.sound]` |
 | `leanchecker-paranoid --fresh` | Full-env strict re-checker | PASS (70.11s) | PASS (70.77s) | PASS (63.77s) | Full environment replay |
-| `con-leche` | Independent export checker | PASS (0.87s) | PASS (0.84s) | PASS (0.81s) | 9.1–13.0 MB export |
-| `con-ron` | Independent export checker | PASS (0.44s) | PASS (0.47s) | PASS (0.34s) | 9.1–13.0 MB export |
+| `con-leche` | Export checker | PASS (0.87s) | PASS (0.84s) | PASS (0.81s) | 9.1–13.0 MB export |
+| `con-ron` | Export checker | PASS (0.44s) | PASS (0.47s) | PASS (0.34s) | 9.1–13.0 MB export |
 | `nanoda_bin` | Independent Rust kernel | PASS (1.27s) | PASS (1.51s) | PASS (0.75s) | Hard-error `[propext, Quot.sound]` only |
 | `lean4lean` (local binary) | Nightly `4.35.0-2026-09-06` | ABI mismatch\* | ABI mismatch\* | ABI mismatch\* | Honest R7 `issue` (see [`LIMITATIONS.md`](LIMITATIONS.md)) |
 
@@ -112,9 +114,9 @@ See [`REPLICATION.md`](REPLICATION.md), [`CLAIMS.md`](CLAIMS.md), [`STATEMENT_FI
 
 ---
 
-## Archival & Palomar Registry Provenance (`v1.1.0`)
+## Archive versions and verification
 
-- **Zenodo Archival DOI (`v1.1.0`):** [`10.5281/zenodo.25266875`](https://doi.org/10.5281/zenodo.25266875)
+The [v1.1.0 source](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/tree/7b65e09dde7ff9c34c52e5d8a5455aedfaed0ef6) is the edition cited by CITATION.cff. [Zenodo](https://doi.org/10.5281/zenodo.25266875) lists 1.0.0 in the version field. The archive ZIP contains the files of the cited commit. The [archive comparison](REPLICATION.md#archive-comparison) lists both DOIs, both tag names and the ZIP digests. Cite the commit you actually used if you worked from main.
 
 - **Software Heritage Snapshot SWHID (`v1.0.0`):** `swh:1:snp:a27bdff700f426366bd05ace6e66c801288ead4d` ([browse archive](https://archive.softwareheritage.org/swh:1:snp:a27bdff700f426366bd05ace6e66c801288ead4d/))
-- **Palomar Registry Readiness:** All `.lean` files use Lean 4.35 `module` headers; standalone zero-import `lean/PalomarChallenge.lean` paired with choice-free `lean/PalomarSolution.lean` passes `lake comparator --config lean/comparator.json` strictly within `["propext", "Quot.sound"]`, and `formalization.yaml` validates against Palomar `v0.4` schema.
+- The comparator checks the targets listed in [comparator.json](lean/comparator.json). A local or CI run alone gives no evidence of registry acceptance.

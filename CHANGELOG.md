@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased verification and citation correction
+
+The citation now identifies the [v1.1.0 source commit](https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers/tree/7b65e09dde7ff9c34c52e5d8a5455aedfaed0ef6). The template follows that edition. [Replication notes](REPLICATION.md#archive-comparison) distinguish the two deposited ZIPs from the labels assigned by the registry. The original timestamp files remain unchanged. CI checks the current manifest and enforces the dependency policy on 39 named declarations. The manuscripts and proof sources are unchanged.
+
 All notable changes to this formal verification campaign and strategic monograph are documented in this file.
 
 ## [1.0.0] — 2026-12-15

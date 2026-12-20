@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this formalization, strategic audit, oracle suite, or monograph, please cite it using the metadata below."
+message: "This citation identifies the v1.1.0 source tag. Its Zenodo record lists 1.0.0. For a later revision, cite its full Git commit as well."
 title: "Strategic Reductions, Certified Dead-End Barriers, and the Exact Proof Frontier for Erdős Problem #142: Twelve Choice-Free Machine-Checked Theorems in Zero-Mathlib Lean 4.35.0"
-abstract: "A candid strategic triage and 12-angle mathematical attack (A01–A12) on Erdős Problem #142 formalized in zero-Mathlib, 100% choice-free Lean 4.35.0 (34/34 theorems strictly inside [propext, Quot.sound]), independently audited across 5/5 ABI-compatible Lean kernels, paired with a 4/4 live negative tamper gate, exact-arithmetic Python oracle, 15/15 pytest suite, 4 publication figures, and a 10-page zero-warning AMS-LaTeX monograph. Preprint — not peer reviewed; Erdős Problem #142 remains OPEN."
+abstract: "Twelve formal reductions and obstructions for arithmetic progressions, together with 12 witness statements and 10 adversarial tests. The reductions retain their hypotheses. The barriers apply to the specified methods. Lean 4.35.0 with no Mathlib dependency. This AI-assisted preprint has no external peer review and makes no claim to resolve Erdős problem 142."
 type: software
 authors:
   - family-names: "Donahue"
@@ -10,6 +10,7 @@ authors:
     email: "0_0@0thernes.art"
     affiliation: "Independent Researcher, Spokane, Washington, USA"
 version: "1.1.0"
+commit: "7b65e09dde7ff9c34c52e5d8a5455aedfaed0ef6"
 doi: "10.5281/zenodo.25266875"
 date-released: "2026-12-15"
 license: "Apache-2.0"
