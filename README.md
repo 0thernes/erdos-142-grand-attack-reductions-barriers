@@ -11,6 +11,20 @@
 
 ---
 
+## Current files and the historical timestamp
+
+For this revision, check [MANIFEST.sha256](MANIFEST.sha256) on an LF checkout
+with `sha256sum -c MANIFEST.sha256`. It lists every tracked file except
+itself. The entries hash the exact file contents stored by Git. Record the
+commit ID with your results.
+
+[CHECKSUMS.sha256](CHECKSUMS.sha256) and the adjacent `.tsr` and `.ots`
+files preserve an earlier timestamp submission. Those receipts concern
+the original list, whose SHA-256 digest is
+`8fcaddfa527bb59a1711de4a6d675ddf8d42440fb10f782114928fe352fce41f`. Some entries predate later edits.
+Use that file only when investigating the original submission. The
+receipts do not authenticate the new inventory, authorship or the proofs.
+
 ## Executive Strategic Verdict: What Works vs. What Provably Fails
 
 | Tier | Angles | Machine-Checked Verdict |

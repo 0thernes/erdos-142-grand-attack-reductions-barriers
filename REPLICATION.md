@@ -2,6 +2,20 @@
 
 Every proof, axiom audit, multi-kernel check, tamper probe, exact-arithmetic oracle calculation, publication figure, PDF monograph, and cryptographic digest in this repository can be replicated deterministically from scratch.
 
+## Current files and the historical timestamp
+
+For this revision, check [MANIFEST.sha256](MANIFEST.sha256) on an LF checkout
+with `sha256sum -c MANIFEST.sha256`. It lists every tracked file except
+itself. The entries hash the exact file contents stored by Git. Record the
+commit ID with your results.
+
+[CHECKSUMS.sha256](CHECKSUMS.sha256) and the adjacent `.tsr` and `.ots`
+files preserve an earlier timestamp submission. Those receipts concern
+the original list, whose SHA-256 digest is
+`8fcaddfa527bb59a1711de4a6d675ddf8d42440fb10f782114928fe352fce41f`. Some entries predate later edits.
+Use that file only when investigating the original submission. The
+receipts do not authenticate the new inventory, authorship or the proofs.
+
 ## Prerequisites
 - **Lean 4.35.0** via `elan` (automatically selected by [`lean/lean-toolchain`](lean/lean-toolchain) = `leanprover/lean4:v4.35.0`; **zero external Lean packages / zero Mathlib download required**).
 - **Python 3.12+** with `pytest` (exact oracle `scripts/attempt_all_12_angles.py` uses Python standard library only; `numpy` + `matplotlib` only for regenerating `paper/figures/*.png`).
@@ -52,7 +66,7 @@ Expected: 10-page PDF with 0 errors, 0 overfull hboxes, 0 BibTeX warnings.
 
 ### 7. Verify SHA-256 Manifest, DigiCert RFC 3161 TSA & OpenTimestamps
 ```bash
-sha256sum -c CHECKSUMS.sha256
+sha256sum -c MANIFEST.sha256
 openssl ts -reply -in CHECKSUMS.sha256.tsr -text
 ```
-Expected: 100% of tracked repository files match `CHECKSUMS.sha256`, and the DigiCert RFC 3161 timestamp token matches `SHA-256(CHECKSUMS.sha256)`.
+The current inventory should pass for every listed file. The timestamp commands below inspect the historical submission only.
